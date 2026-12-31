@@ -1,8 +1,8 @@
 name: daily-bet
 on:
   schedule:
-    - cron: "0 15 * * *"   # 10 AM EST: today's pick
-    - cron: "0 22 * * *"   # 5 PM EST: later line check
+    - cron: "0 15 * * *"
+    - cron: "0 22 * * *"
   workflow_dispatch:
 permissions:
   contents: write
