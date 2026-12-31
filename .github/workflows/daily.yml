@@ -17,5 +17,5 @@ jobs:
       - run: |
           git config user.name bet-bot
           git config user.email bot@users.noreply.github.com
-          git add docs history.json
+          git add -A
           git diff --cached --quiet || (git commit -m update && git push)
