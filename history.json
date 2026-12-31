@@ -15,5 +15,22 @@
   "price": 5.75,
   "prob": 0.18466353677621283,
   "edge": 0.06181533646322368
+ },
+ {
+  "sport": "basketball_nba",
+  "id": "387a0bb14c3c956ac5d8064d804c8442",
+  "game": "San Antonio Spurs at Charlotte Hornets",
+  "teams": [
+   "San Antonio Spurs",
+   "Charlotte Hornets"
+  ],
+  "start": "2026-12-31T18:10:00Z",
+  "market": "h2h",
+  "name": "Charlotte Hornets",
+  "point": null,
+  "book": "FanDuel",
+  "price": 4.3,
+  "prob": 0.24662813102119463,
+  "edge": 0.060500963391136864
  }
 ]
