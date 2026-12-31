@@ -1,0 +1,19 @@
+[
+ {
+  "sport": "americanfootball_nfl",
+  "id": "be268ce293cf4fad1c0c867a3ca4c257",
+  "game": "Baltimore Ravens at Cincinnati Bengals",
+  "teams": [
+   "Baltimore Ravens",
+   "Cincinnati Bengals"
+  ],
+  "start": "2027-01-01T01:16:00Z",
+  "market": "h2h",
+  "name": "Baltimore Ravens",
+  "point": null,
+  "book": "BetMGM",
+  "price": 5.75,
+  "prob": 0.18466353677621283,
+  "edge": 0.06181533646322368
+ }
+]
