@@ -33,5 +33,22 @@
   "price": 4.3,
   "prob": 0.24662813102119463,
   "edge": 0.060500963391136864
+ },
+ {
+  "sport": "basketball_nba",
+  "id": "8e77ce35933c6111ecd32e5cfd7bf93f",
+  "game": "Philadelphia 76ers at Milwaukee Bucks",
+  "teams": [
+   "Philadelphia 76ers",
+   "Milwaukee Bucks"
+  ],
+  "start": "2027-01-02T01:10:00Z",
+  "market": "h2h",
+  "name": "Milwaukee Bucks",
+  "point": null,
+  "book": "FanDuel",
+  "price": 6.6,
+  "prob": 0.16452074391988553,
+  "edge": 0.08583690987124437
  }
 ]
