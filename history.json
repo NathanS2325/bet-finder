@@ -51,5 +51,22 @@
   "prob": 0.16452074391988553,
   "edge": 0.08583690987124437,
   "later_prob": 0.19224555735056542
+ },
+ {
+  "sport": "americanfootball_ncaaf",
+  "id": "497a309c88d6879588346836f8b74c4f",
+  "game": "Oklahoma Sooners at Wisconsin Badgers",
+  "teams": [
+   "Oklahoma Sooners",
+   "Wisconsin Badgers"
+  ],
+  "start": "2027-01-02T17:00:00Z",
+  "market": "h2h",
+  "name": "Oklahoma Sooners",
+  "point": null,
+  "book": "BetMGM",
+  "price": 2.15,
+  "prob": 0.4782608695652174,
+  "edge": 0.02826086956521734
  }
 ]
